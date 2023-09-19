@@ -1,6 +1,6 @@
 
 # Call for Papers - _communication+1_
-## Volume 10 - "Media Aesthetics"
+## Volume 11 - "Media Aesthetics"
 
 communication +1 is seeking proposals for Volume 10, "Media Aesthetics." <br>
 Co-edited by Hank Gerba and Zachary J. McDowell.
