@@ -36,4 +36,4 @@ Jussi Parikka, University of Southampton, United Kingdom<br>
 John Durham Peters, University of Iowa<br>
 Gil Rodman, University of Minnesota<br>
 Florian Sprenger, Goethe-University Frankfurt, Germany<br>
-Johnathan Sterne, McGill University Ted Striphas, University of Colorado, Boulder Greg Wise, Arizona State University<br>
+Johnathan Sterne, McGill University Ted Striphas, University of Colorado, Boulder Greg Wise, Arizona State University
