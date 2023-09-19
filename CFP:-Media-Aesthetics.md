@@ -7,7 +7,7 @@ Co-edited by Hank Gerba and Zachary J. McDowell.
 
 In our age of ubiquitous computation, “sense and the senses turn to eyewash.”<sup>[1](#myfootnote1)</sup> Or so proclaimed Friedrich Kittler, fearing that the operationalization of boolean logic, materialized and ever-miniaturized in the transistor, would sever the connection between media and the human senses. Digital communication between machines would pass seamlessly below the threshold of perception, which would only ever be rendered in the strictest computational sense. Must theories of media and communication abdicate the body as a locus of theoretical inquiry?
 
-Despite the micro-temporality of computational media, this collection aims to reintroduce media of all kinds to the sensory by asking after the relationship between media and aesthetics. We understand aesthetics broadly, following M. Beatrice Fazi, who writes that “aesthetics is [here] understood in a manner that is more in keeping with its etymological roots––which lie in the term aisthesis––and it is thus conceptualized as a theory of sensory knowledge.”[^2] With this definition, the collection hopes to provide a space in which the sensory can refocus critical and political questions of embodiment, mediation, and subjectivation.
+Despite the micro-temporality of computational media, this collection aims to reintroduce media of all kinds to the sensory by asking after the relationship between media and aesthetics. We understand aesthetics broadly, following M. Beatrice Fazi, who writes that “aesthetics is [here] understood in a manner that is more in keeping with its etymological roots––which lie in the term aisthesis––and it is thus conceptualized as a theory of sensory knowledge.”<sup>[2](#myfootnote2)</sup> With this definition, the collection hopes to provide a space in which the sensory can refocus critical and political questions of embodiment, mediation, and subjectivation.
 
 This collection seeks engagement with and between the many existing species of media studies and communications. By focusing on the aesthetic, we also hope to expand the study of media and communication beyond their traditional institutional and methodological boundaries. We strongly encourage intersectional and interdisciplinary engagements with the aesthetic as it functions theoretically, methodologically, spatially, institutionally, historically, and in relation to the study of media and communication.
 
@@ -38,7 +38,8 @@ Gil Rodman, University of Minnesota<br>
 Florian Sprenger, Goethe-University Frankfurt, Germany<br>
 Johnathan Sterne, McGill University Ted Striphas, University of Colorado, Boulder Greg Wise, Arizona State University
 
+### References
 <a name="myfootnote1">1</a>: Kittler, Friedrich. Gramophone, Film, Typewriter. Translated by Geoffrey Winthrop-Young and Michael Wutz. Stanford, CA: Stanford University Press, 1999, 1.
 
-[^2]: Fazi, M. Beatrice. Contingent Computation: Abstraction, Experience, and Indeterminacy in Computational Aesthetics. Washington, DC: Rowman & Littlefield, 2018, 9.
+<a name="myfootnote2">2</a>: Fazi, M. Beatrice. Contingent Computation: Abstraction, Experience, and Indeterminacy in Computational Aesthetics. Washington, DC: Rowman & Littlefield, 2018, 9.
  
