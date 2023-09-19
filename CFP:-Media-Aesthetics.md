@@ -38,7 +38,7 @@ Gil Rodman, University of Minnesota<br>
 Florian Sprenger, Goethe-University Frankfurt, Germany<br>
 Johnathan Sterne, McGill University Ted Striphas, University of Colorado, Boulder Greg Wise, Arizona State University
 
-### References
+## References
 <a name="myfootnote1">1</a>: Kittler, Friedrich. Gramophone, Film, Typewriter. Translated by Geoffrey Winthrop-Young and Michael Wutz. Stanford, CA: Stanford University Press, 1999, 1.
 
 <a name="myfootnote2">2</a>: Fazi, M. Beatrice. Contingent Computation: Abstraction, Experience, and Indeterminacy in Computational Aesthetics. Washington, DC: Rowman & Littlefield, 2018, 9.
