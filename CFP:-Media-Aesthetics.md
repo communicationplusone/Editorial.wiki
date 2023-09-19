@@ -1,5 +1,5 @@
 
-# Call for Papers - communication+1
+# Call for Papers - _communication+1_
 ## Volume 10 - "Media Aesthetics"
 
 communication +1 is seeking proposals for Volume 10, "Media Aesthetics." <br>
