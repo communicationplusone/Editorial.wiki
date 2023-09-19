@@ -21,16 +21,16 @@ Briankle G. Chang, University of Massachusetts Amherst Zachary J. McDowell, Univ
 
 ## Advisory Board
 
-Kuan-Hsing Chen, National Chiao Tung University, Taiwan
-Sean Johnson Andrews, Columbia College Chicago
-Nathalie Casemajor, University of Québec Outaouais
-Bernard Geoghegan, King’s College London, United Kingdom
-Lawrence Grossberg, University of North Carolina Chapel Hill
-David Gunkel, Northern Illinois University
-Peter Krapp, University of California Irvine
-Catherine Malabou, Kingston University, United Kingdom
-Jussi Parikka, University of Southampton, United Kingdom
-John Durham Peters, University of Iowa
-Gil Rodman, University of Minnesota
-Florian Sprenger, Goethe-University Frankfurt, Germany
-Johnathan Sterne, McGill University Ted Striphas, University of Colorado, Boulder Greg Wise, Arizona State University
+Kuan-Hsing Chen, National Chiao Tung University, Taiwan<br>
+Sean Johnson Andrews, Columbia College Chicago<br>
+Nathalie Casemajor, University of Québec Outaouais<br>
+Bernard Geoghegan, King’s College London, United Kingdom<br>
+Lawrence Grossberg, University of North Carolina Chapel Hill<br>
+David Gunkel, Northern Illinois University<br>
+Peter Krapp, University of California Irvine<br>
+Catherine Malabou, Kingston University, United Kingdom<br>
+Jussi Parikka, University of Southampton, United Kingdom<br>
+John Durham Peters, University of Iowa<br>
+Gil Rodman, University of Minnesota<br>
+Florian Sprenger, Goethe-University Frankfurt, Germany<br>
+Johnathan Sterne, McGill University Ted Striphas, University of Colorado, Boulder Greg Wise, Arizona State University<br>
