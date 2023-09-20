@@ -20,7 +20,8 @@ The aim of communication +1 is to promote new approaches and open new horizons i
 
 ## Editors
 
-Briankle G. Chang, University of Massachusetts Amherst Zachary J. McDowell, University of Illinois at Chicago
+Briankle G. Chang, University of Massachusetts Amherst <br>
+Zachary J. McDowell, University of Illinois at Chicago
 
 ## Advisory Board
 
