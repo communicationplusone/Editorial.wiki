@@ -16,7 +16,14 @@ Upon invitation, full-text submissions will be due April 15, 2024, with expected
 
 ## About the Journal
 
-The aim of communication +1 is to promote new approaches and open new horizons in the study of communication from an interdisciplinary perspective. We are particularly committed to promoting research that seeks to constitute new areas of inquiry and to explore new frontiers of theoretical activities linking the study of communication to both established and emerging research programs in the humanities, social sciences, and arts. Other than the commitment to rigorous scholarship, communication +1 sets no specific agenda. Its primary objective is to create a space for thoughtful experiments and for communicating these experiments. The journal's website is https://scholarworks.umass.edu/cpo/.
+Started in 2011, the aim of communication +1 is to promote new approaches and open new horizons in the study of communication from an interdisciplinary perspective. We are particularly committed to promoting research that seeks to constitute new areas of inquiry and to explore new frontiers of theoretical activities linking the study of communication to both established and emerging research programs in the humanities, social sciences, and arts. Other than the commitment to rigorous scholarship, communication +1 sets no specific agenda. Its primary objective is to create a space for thoughtful experiments and for communicating these experiments. 
+
+We are a DOAJ-listed Platinum Open Access Journal.
+We never charge anyone for publication (APC) or for access. 
+We are part of the Open Humanities Press.
+
+
+The journal's website is https://scholarworks.umass.edu/cpo/.
 
 ## Editors
 
