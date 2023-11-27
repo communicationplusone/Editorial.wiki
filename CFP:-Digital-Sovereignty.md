@@ -15,19 +15,19 @@ The current discussion on digital sovereignty is an immediate consequence of eco
 
 Toupin 2019; Amoore 2020). The planned special issue of the journal communication+1 takes this as an opportunity to represent current research on the topic of digital sovereignty in all its breadth. We are seeking abstracts (500 words max.) for submissions until December 31, 2023 (to be sent to christoph.borbach@uni-siegen.de, subject: “communication+1 Special Issue: Digital Sovereignty”), that might address—but are not limited to—one or more of the following topics:
 
-● Practices and technologies of data sovereignty
-● Conceptual work on the terminology: what does “digital sovereignty” mean and what does it
-look like
-● Perspectives on digital and data sovereignty beyond the Global North
-● Data bias and data discrimination as counterparts of digital sovereignty
-● Histories and fictions/imaginaries of digital sovereignty
-● Relevance of activist groups and countercultures to prevent data discrimination
-● Legal aspects of data sovereignty, also from a historical perspective
-● Ethical aspects of sensor media
-● Media technologies and politics of sensors and sensing
-● Sociological perspectives on sensor practices
-● Ubiquitous datafication
-● Counterpractices to regain digital sovereignty
-● Potentials of praxeology to investigate modes of digital sovereignty
-● Dangers of ubiquitous datafication for sovereignty in the digital age
-● Data-processing law and legal aspects of digital data sovereignty
+* Practices and technologies of data sovereignty
+* Conceptual work on the terminology: what does “digital sovereignty” mean and what does it
+* look like
+* Perspectives on digital and data sovereignty beyond the Global North
+* Data bias and data discrimination as counterparts of digital sovereignty
+* Histories and fictions/imaginaries of digital sovereignty
+* Relevance of activist groups and countercultures to prevent data discrimination
+* Legal aspects of data sovereignty, also from a historical perspective
+* Ethical aspects of sensor media
+* Media technologies and politics of sensors and sensing
+* Sociological perspectives on sensor practices
+* Ubiquitous datafication
+* Counterpractices to regain digital sovereignty
+* Potentials of praxeology to investigate modes of digital sovereignty
+* Dangers of ubiquitous datafication for sovereignty in the digital age
+* Data-processing law and legal aspects of digital data sovereignty
