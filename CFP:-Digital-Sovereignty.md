@@ -1,5 +1,4 @@
-Call for Papers:
-Communication+1
+Call for Papers: _communication+1_
 
 Special Issue on “Digital Sovereignty”
 ed. Christoph Borbach, Carolin Gerlitz, and Tristan Thielmann
